@@ -14,10 +14,15 @@
   "del": 188,
   "oid": "520ac1e5a12a9d368dd72c7126711a4fbc1e9ba7"
  },
+ "VeterinerTakip": {
+  "add": 105948,
+  "del": 2510,
+  "oid": "4604accab32b80715769582ef9dc095b818719af"
+ },
  "adembtr": {
   "add": 1484,
   "del": 391,
-  "oid": "7b872f69535e2d00f2ce2872f448b1c89a7726f0"
+  "oid": "13a46003bac487e55e0550fbff11800f4353eb57"
  },
  "adembtr.github.io": {
   "add": 10636,
@@ -43,6 +48,11 @@
   "add": 14655,
   "del": 0,
   "oid": "0cca9201717c815397a65e4481c689a09e975d03"
+ },
+ "deprem-dedektoru-iot": {
+  "add": 4456,
+  "del": 212,
+  "oid": "404cc0c058afdbaccd45f0ed63e83cec5afaf0a3"
  },
  "drone-reference-matching": {
   "add": 1649,
