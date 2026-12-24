@@ -22,12 +22,12 @@
  "adembtr": {
   "add": 1484,
   "del": 391,
-  "oid": "2b46c757141585fd14a8c2234bbdf0b39bf1f488"
+  "oid": "8fd169e98c657198cdde28f688e073d3af598f94"
  },
  "adembtr.github.io": {
-  "add": 11333,
-  "del": 6405,
-  "oid": "40629a7d39a74b514cbad1bb6c2463cf7c7a6ca4"
+  "add": 11413,
+  "del": 6485,
+  "oid": "4a4ba000036e9093acd8ba0a655dcc86fe4aa68a"
  },
  "arc-agi3-agent": {
   "add": 12045,
@@ -90,9 +90,9 @@
   "oid": "11f30a8b8c99d7996364610f8b728cac8f02ae7d"
  },
  "nuron-teknofest-2026": {
-  "add": 14361,
-  "del": 30,
-  "oid": "62dd021b9bbe9702100e9f38a749ba381ea30d16"
+  "add": 14373,
+  "del": 55,
+  "oid": "b2f2797c5b85c3bc3838cf2744f9ec9d9bcf2211"
  },
  "pdf-editor": {
   "add": 362,
